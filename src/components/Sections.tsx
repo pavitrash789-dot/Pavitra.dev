@@ -258,21 +258,6 @@ type ProjectItem = {
 
 const REAL_PROJECTS: ProjectItem[] = [
   {
-    id: "pavitra-portfolio",
-    title: "Pavitra Sharma Portfolio",
-    type: "Personal Developer Portfolio",
-    year: "2026",
-    stack: "Next.js, TypeScript, Tailwind CSS, Framer Motion",
-    url: "https://my-portfolio-beta-ochre-netty7ie4y.vercel.app/",
-    status: "live",
-    description: "Personal web portfolio showcasing freelance web development capabilities, transparent upfront pricing, dynamic quote calculations, and direct WhatsApp client enquiry flows.",
-    highlights: [
-      "Dynamic real-time quotation calculator",
-      "Direct WhatsApp enquiry integration",
-      "Fast static generation & editorial layout",
-    ],
-  },
-  {
     id: "kota-carz",
     title: "Kota Carz",
     type: "Self-Drive Car Rental Website",

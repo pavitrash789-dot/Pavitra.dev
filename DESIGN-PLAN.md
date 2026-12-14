@@ -64,7 +64,6 @@
 | [SELECTED WORK] - Plain Index with Focus/Hover Preview                                           |
 | Project Name                     Type                           Year     Stack          Link     |
 | ------------------------------------------------------------------------------------------------ |
-| Pavitra Sharma Portfolio         Developer Portfolio            2026     Next.js, TS    [Live ↗] |
 | Aura Luxe Storefront             E-Commerce & UPI               2025     React, Supa    Concept  |
 | Zenith Clinic Booking            Clinic Management              2025     React, Node    Concept  |
 | Apex Studio Showcase             Creative Portfolio             2024     Next.js        Concept  |
@@ -130,7 +129,6 @@
 | [ Message on WhatsApp ]                |
 +----------------------------------------+
 | [WORK INDEX]                           |
-| Pavitra Sharma Portfolio (2026) [Live] |
 | Aura Luxe Store (2025) · Concept       |
 | Zenith Clinic Booking (2025) · Concept |
 +----------------------------------------+
